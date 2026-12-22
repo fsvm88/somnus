@@ -12,6 +12,6 @@ numpy==2.5.4
 onnx==1.23.2
 onnxruntime==1.31.0
 onnxconverter-common==1.16.0
-transformers==5.20.1
+transformers==5.25.0
 peft==0.21.2
 safetensors==0.8.0
